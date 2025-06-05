@@ -5,7 +5,7 @@
 
 [KeyCloak](https://www.keycloak.org/documentation)
 
-[OpenEMR Documentation](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
+[OpenEMR](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
 
-[OpenOnDemand](https://osc.github.io/ood-documentation/latest/)
+[Open OnDemand](https://osc.github.io/ood-documentation/latest/)
 
